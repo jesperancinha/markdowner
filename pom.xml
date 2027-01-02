@@ -55,7 +55,7 @@
         <maven-release-plugin.version>3.3.1</maven-release-plugin.version>
         <nexus-staging-maven-plugin.version>1.7.0</nexus-staging-maven-plugin.version>
         <maven-jar-plugin.version>3.5.0</maven-jar-plugin.version>
-        <kotlin.version>2.3.0</kotlin.version>
+        <kotlin.version>2.4.21</kotlin.version>
 
         <kotest.version>6.3.0</kotest.version>
         <picocli.version>4.7.7</picocli.version>
@@ -66,7 +66,7 @@
         <markdowner.version>4.0.0</markdowner.version>
         <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
         <jaxb-api.version>2.3.1</jaxb-api.version>
-        <spring-boot-starter-parent.version>4.0.1</spring-boot-starter-parent.version>
+        <spring-boot-starter-parent.version>4.2.1</spring-boot-starter-parent.version>
         <omni-coveragereporter-maven-plugin.version>0.4.5</omni-coveragereporter-maven-plugin.version>
         <kotlinx-coroutines-debug.version>1.10.2</kotlinx-coroutines-debug.version>
     </properties>
