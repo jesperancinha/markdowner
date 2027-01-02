@@ -28,7 +28,7 @@
     <scm>
         <connection>git@github.com:jesperancinha/markdowner.git</connection>
         <developerConnection>git@github.com:jesperancinha/markdowner.git</developerConnection>
-        <url>https://github.com/jesperancinha/markdowner/tree/master/markdowner-core</url>
+        <url>https://github.com/jesperancinha/markdowner/tree/main/markdowner-core</url>
         <tag>4.0.0</tag>
     </scm>
     <distributionManagement>
